@@ -39,7 +39,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 ## Screenshots
 
-<img src="screenshots/01-busy-kitchen-ten-chefs-stadium.jpg" alt="CookFaster: busy kitchen ten chefs stadium" width="49%"> <img src="screenshots/02-moving-train-dining-car.jpg" alt="CookFaster: moving train dining car" width="49%"> <img src="screenshots/03-space-station-galley.jpg" alt="CookFaster: space station galley" width="49%"> <img src="screenshots/04-world-tour-tokyo-restaurant.jpg" alt="CookFaster: world tour tokyo restaurant" width="49%"> <img src="screenshots/05-custom-kitchens.jpg" alt="CookFaster: custom kitchens" width="49%">
+<img src="screenshots/01-busy-kitchen-ten-chefs-stadium.jpg" alt="CookFaster: busy kitchen ten chefs stadium" width="49%"> <img src="screenshots/02-moving-train-dining-car.jpg" alt="CookFaster: moving train dining car" width="49%"> <img src="screenshots/03-space-station-galley.jpg" alt="CookFaster: space station galley" width="49%"> <img src="screenshots/04-world-tour-tokyo-restaurant.jpg" alt="CookFaster: world tour tokyo restaurant" width="49%"> <img src="screenshots/05-custom-kitchens.jpg" alt="CookFaster: custom kitchens" width="49%"> <img src="screenshots/06-cruise-ship-kitchen.jpg" alt="CookFaster: cruise ship kitchen" width="49%">
 
 <img src="screenshots/cookfaster-gameplay-1.gif" alt="CookFaster gameplay clip 1" width="49%"> <img src="screenshots/cookfaster-gameplay-2.gif" alt="CookFaster gameplay clip 2" width="49%">
 
