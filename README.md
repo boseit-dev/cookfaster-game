@@ -8,14 +8,14 @@
 
 ## Download
 
-Latest version: **<!-- sync:version:cookfaster -->2.0.3<!-- /sync -->**, released <!-- sync:date:cookfaster -->21 December 2026<!-- /sync -->.
+Latest version: **<!-- sync:version:cookfaster -->2.0.4<!-- /sync -->**, released <!-- sync:date:cookfaster -->22 December 2026<!-- /sync -->.
 
 <!-- sync:downloads:cookfaster -->
 | Build | Download | Size |
 |---|---|---|
-| Windows installer (64-bit) | [cookfaster-2.0.3-windows-x64-setup.exe](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.3/cookfaster-2.0.3-windows-x64-setup.exe) | 113 MB |
-| macOS, Apple silicon (zip) | [cookfaster-2.0.3-macos-arm64.zip](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.3/cookfaster-2.0.3-macos-arm64.zip) | 118 MB |
-| macOS, Intel (zip) | [cookfaster-2.0.3-macos-x64.zip](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.3/cookfaster-2.0.3-macos-x64.zip) | 125 MB |
+| Windows installer (64-bit) | [cookfaster-2.0.4-windows-x64-setup.exe](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.4/cookfaster-2.0.4-windows-x64-setup.exe) | 113 MB |
+| macOS, Apple silicon (zip) | [cookfaster-2.0.4-macos-arm64.zip](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.4/cookfaster-2.0.4-macos-arm64.zip) | 118 MB |
+| macOS, Intel (zip) | [cookfaster-2.0.4-macos-x64.zip](https://github.com/boseit-dev/boseit-builds/releases/download/cookfaster-2.0.4/cookfaster-2.0.4-macos-x64.zip) | 125 MB |
 <!-- /sync -->
 
 Installed copies update themselves. Installing steps are [below](#installing).
@@ -25,9 +25,9 @@ Installed copies update themselves. Installing steps are [below](#installing).
 <!-- sync:checksums:cookfaster -->
 | File | SHA-256 |
 |---|---|
-| `cookfaster-2.0.3-windows-x64-setup.exe` | `b7be1daa48b7239aa2ff09bbc3c34b6a97a0601398d06fe5eaf67dbdfa15d14b` |
-| `cookfaster-2.0.3-macos-arm64.zip` | `c8d3d65aa56594c0354ba8e117c9283b8e14cba49a2e48410195b3a12bd9b64e` |
-| `cookfaster-2.0.3-macos-x64.zip` | `cbe5480d27080a8d158e0bdebda35fc0cd25e8de62a4aa74b1f3b8a4e056b4ac` |
+| `cookfaster-2.0.4-windows-x64-setup.exe` | `1e5cdaeb0268abeb1e60b8319ba04d3d656ae9b6bdc43b274bd4f9f7d19066f4` |
+| `cookfaster-2.0.4-macos-arm64.zip` | `9c7cbe052499f8c78cd5d48001ce3f4c352fa349b6d3e88dfa86ad730c62d164` |
+| `cookfaster-2.0.4-macos-x64.zip` | `d33948fb6457c53aa82f11e1983b053e5763ac0aecb1b9f58979015ccc5aa4b6` |
 <!-- /sync -->
 
 To check a download on a Mac, run `shasum -a 256` followed by the file name in Terminal. On Windows, run `certutil -hashfile` followed by the file name and `SHA256` in Command Prompt. The result should match the table.
@@ -152,6 +152,7 @@ Without an account, your progress stays on your computer. With one, the game sto
 <!-- sync:history:cookfaster -->
 | Version | Released | Release notes |
 |---|---|---|
+| 2.0.4 | 22 December 2026 | [What's new in 2.0.4](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-2.0.4) |
 | 2.0.3 | 21 December 2026 | [What's new in 2.0.3](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-2.0.3) |
 | 2.0.2 | 21 December 2026 | [What's new in 2.0.2](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-2.0.2) |
 | 2.0.1 | 21 December 2026 | [What's new in 2.0.1](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-2.0.1) |
@@ -159,7 +160,6 @@ Without an account, your progress stays on your computer. With one, the game sto
 | 1.5.0 | 14 December 2026 | [What's new in 1.5.0](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-1.5.0) |
 | 1.4.0 | 14 December 2026 | [What's new in 1.4.0](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-1.4.0) |
 | 1.3.1 | 14 December 2026 | [What's new in 1.3.1](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-1.3.1) |
-| 1.3.0 | 14 December 2026 | [What's new in 1.3.0](https://github.com/boseit-dev/boseit-builds/releases/tag/cookfaster-1.3.0) |
 <!-- /sync -->
 
 Every release, with full notes and checksums, is on the [releases page](https://github.com/boseit-dev/boseit-builds/releases?q=cookfaster).
